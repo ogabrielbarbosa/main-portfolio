@@ -21,7 +21,8 @@ let start = 0;
 
 export function accentAt(time = Date.now()): [number, number, number] {
   if (!start) start = startedAt();
-  const pos = (time - start) / STEP_MS;
+  // `time` can precede `start`: it is read a tick earlier on a first visit, or the clock moved back.
+  const pos = Math.max(0, time - start) / STEP_MS;
   const i = Math.floor(pos) % PALETTE.length;
   const frac = pos - Math.floor(pos);
   const mix = frac < 0.4 ? 0 : (1 - Math.cos(((frac - 0.4) / 0.6) * Math.PI)) / 2;
