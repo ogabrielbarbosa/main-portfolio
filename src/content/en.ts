@@ -1,4 +1,4 @@
-import { EXPERIENCE_PATH, LINKS } from "./shared";
+import { ABOUT_PATH, EXPERIENCE_PATH, LINKS } from "./shared";
 import type { Dictionary } from "./types";
 
 export const en: Dictionary = {
@@ -10,7 +10,7 @@ export const en: Dictionary = {
   },
   nav: [
     { label: "work", href: EXPERIENCE_PATH.en },
-    { label: "about", href: "/en/about" },
+    { label: "about", href: ABOUT_PATH.en },
   ],
   intro: { name: "Gabriel Barbosa", photoAlt: "Gabriel Barbosa" },
   lede: {

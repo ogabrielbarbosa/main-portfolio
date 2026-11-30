@@ -51,7 +51,7 @@ The team decided to rewrite the front end in React, with Supabase already as the
 1. Mapped the whole old app before writing code: every message type, format, assignment rule and tag. The new version couldn't lose anything customers already relied on.
 2. Went after the weight. The old app reloaded the entire list on every new message. I rebuilt the chat with a lean list and an event-driven cache: a message arrives, only its conversation changes.
 3. Made realtime respect the filters on screen: a conversation only enters the list if it matches the open filter, with no reload.
-4. Loaded messages in pages. The chat opens with the 20 most recent and fetches older ones as you scroll up. To find and jump to an old message without reading the whole history, I built two-way pagination: <ProjectLink href="/en/projects/chat-message-search">Message search optimization</ProjectLink>.
+4. Loaded messages in pages. The chat opens with the 20 most recent and fetches older ones as you scroll up. To find and jump to an old message without reading the whole history, I built two-way pagination: <ProjectLink href="/projects/chat-message-search">Message search optimization</ProjectLink>.
 5. After launch, I stayed on the front line until the chat stopped breaking: tracked down the cause of every urgent bug and merged the work of 3 developers into one release.
 
 ## Result

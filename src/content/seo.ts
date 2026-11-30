@@ -35,10 +35,8 @@ export function pageMetadata({
   return {
     title,
     description,
-    alternates: {
-      canonical: url,
-      languages: { "pt-BR": paths.pt, en: paths.en, "x-default": paths.pt },
-    },
+    // English-only for now: no hreflang pair, since the Portuguese pages aren't reachable.
+    alternates: { canonical: url },
     openGraph: {
       type,
       url,
@@ -46,7 +44,6 @@ export function pageMetadata({
       title,
       description,
       locale: OG_LOCALE[locale],
-      alternateLocale: OG_LOCALE[locale === "pt" ? "en" : "pt"],
       images: [OG_IMAGE],
     },
     twitter: { card: "summary_large_image", title, description, images: [OG_IMAGE.url] },

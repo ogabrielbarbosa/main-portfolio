@@ -13,13 +13,13 @@ export const SECTION_IDS = {
   projects: "projects",
 } as const;
 
-export const HOME_PATH = { pt: "/", en: "/en" } as const;
+export const HOME_PATH = { pt: "/", en: "/" } as const;
 
-export const ABOUT_PATH = { pt: "/about", en: "/en/about" } as const;
+export const ABOUT_PATH = { pt: "/about", en: "/about" } as const;
 
-// Case pages: /projects/<slug> and /en/projects/<slug>.
-export const CASE_PATH = { pt: "/projects", en: "/en/projects" } as const;
+// Case pages: /projects/<slug>. English is served at the clean URLs for now (see proxy.ts).
+export const CASE_PATH = { pt: "/projects", en: "/projects" } as const;
 
 
-// Experience pages: /experience/<slug> and /en/experience/<slug>.
-export const EXPERIENCE_PATH = { pt: "/experience", en: "/en/experience" } as const;
+// Experience pages: /experience/<slug>.
+export const EXPERIENCE_PATH = { pt: "/experience", en: "/experience" } as const;
